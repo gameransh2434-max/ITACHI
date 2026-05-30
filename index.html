@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ITACHI — The Ultimate Discord Bot</title>
+<meta name="description" content="ITACHI is an all-in-one Discord bot featuring antinuke, automod, leveling, tickets, games and 250+ commands." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner container">
+    <a href="#top" class="brand">
+      <span class="brand-mark">ﾂ</span>
+      <span class="brand-name">ITACHI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#commands">Commands</a>
+      <a href="#stats">Stats</a>
+      <a href="#bot">Bot</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="https://discord.gg/cvJzmU8qCn" target="_blank" rel="noopener">Support</a>
+      <a class="btn btn-primary" href="#invite">Invite Bot</a>
+    </div>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-inner">
+    <h1 class="hero-title">
+      The <span class="grad">Ultimate</span> All-in-One<br/>
+      Discord Bot.
+    </h1>
+    <p class="hero-sub">
+      ITACHI is a battle-tested all-in-one bot with antinuke, advanced automod, leveling,
+      tickets, games and 250+ commands — built to dominate your server.
+    </p>
+    <div class="hero-cta">
+      <a class="btn btn-primary btn-lg" href="#invite">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.834 19.834 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.331c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+        Add to Server
+      </a>
+      <a class="btn btn-outline btn-lg" href="https://discord.gg/cvJzmU8qCn" target="_blank" rel="noopener">Join Support</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num">250+</div><div class="stat-lbl">Commands</div></div>
+      <div class="stat"><div class="stat-num">90+</div><div class="stat-lbl">Slash Commands</div></div>
+      <div class="stat"><div class="stat-num">60+</div><div class="stat-lbl">Cogs</div></div>
+      <div class="stat"><div class="stat-num">24/7</div><div class="stat-lbl">Uptime</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ITACHI BOT IDENTITY CARD -->
+<section id="bot" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">The Bot</div>
+      <h2>Meet <span class="grad">ITACHI</span>.</h2>
+      <p class="lead">Your battle-ready, always-on Discord companion.</p>
+    </div>
+    <div class="bot-card">
+      <div class="bot-avatar-wrap">
+        <img id="botAvatar" class="bot-avatar"
+             src="https://cdn.discordapp.com/embed/avatars/0.png"
+             alt="ITACHI bot avatar"/>
+        <span id="botStatusDot" class="bot-status-dot offline" title="Status"></span>
+      </div>
+      <div class="bot-info">
+        <div class="bot-name-row">
+          <h3 class="bot-name">ITACHI</h3>
+          <span class="bot-tag">#BOT</span>
+        </div>
+        <div class="bot-id-row">
+          <span class="muted">Discord ID:</span>
+          <code id="botId">1485213384029765693</code>
+          <button class="copy-btn" id="copyId" title="Copy ID">Copy</button>
+        </div>
+        <div class="bot-status-row">
+          <span id="botStatusBadge" class="status-badge offline">
+            <span class="dot"></span> <span id="botStatusText">Checking…</span>
+          </span>
+          <span class="muted small" id="botPing"></span>
+        </div>
+        <p class="muted small bot-blurb">
+          Maintained by <b>MADARAX Development™</b> — built for elite Discord communities.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Features</div>
+      <h2>Everything your server needs.<br/><span class="muted">In one bot.</span></h2>
+      <p class="lead">ITACHI bundles enterprise-grade moderation with the fun and utility your community loves — no extra bots required.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-icon">🛡️</div>
+        <h3>Antinuke Pro</h3>
+        <p>Auto-detect raids, mass bans, channel/role wipes and webhook abuse. One persistent <b>ITACHI</b> recovery role keeps you in control.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🤖</div>
+        <h3>Smart Automod</h3>
+        <p>Anti-spam, anti-link, anti-invite, anti-caps, anti-mass-mention and emoji spam protection — all configurable per server.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚖️</div>
+        <h3>Full Moderation Suite</h3>
+        <p>Ban, kick, mute, warn, lock, hide, jail, role manage, message purge and more — with audit logging built-in.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🚫</div>
+        <h3>Punishment / Blacklist React</h3>
+        <p>Blacklist any reaction. Offenders get warned, then a 10-min timeout, then 1 hour — every value fully configurable.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📊</div>
+        <h3>Leveling &amp; XP</h3>
+        <p>Beautiful rank cards, role rewards, voice XP, leaderboards and customizable level-up messages.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎫</div>
+        <h3>Tickets &amp; Support</h3>
+        <p>Per-category tickets, transcripts, claim system and staff panels — production-ready out of the box.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎉</div>
+        <h3>Giveaways</h3>
+        <p>Multi-winner giveaways with role/server requirements, reroll, end-early and persistent storage.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📨</div>
+        <h3>Invite Tracking</h3>
+        <p>Track who invited whom, leaderboards, fake/leaves detection and per-role invite rewards.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎮</div>
+        <h3>Games &amp; Fun</h3>
+        <p>Blackjack, slots, chess, trivia, rock-paper-scissors and more to keep your members engaged.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⛏️</div>
+        <h3>Minecraft Status</h3>
+        <p>Live MC server status panels with player counts, MOTD rendering and uptime watchdog.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">😀</div>
+        <h3>Emoji &amp; Sticker Steal</h3>
+        <p>One-command emoji and sticker stealing — handles animated, static and Lottie formats safely.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔊</div>
+        <h3>Join 2 Create</h3>
+        <p>Dynamic voice channels — members get their own VC the moment they join, with full owner controls.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎨</div>
+        <h3>Vanity Roles</h3>
+        <p>Reward members who put your vanity in their status with auto-assigned cosmetic roles.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">📝</div>
+        <h3>Logging &amp; Backup</h3>
+        <p>Comprehensive event logging plus full server backups you can restore in one click.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🎂</div>
+        <h3>Birthdays &amp; More</h3>
+        <p>Birthday tracker, AFK system, sticky messages, autoresponder, autoreact, autorole and verification.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="commands" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Commands</div>
+      <h2>250+ commands. <span class="muted">Zero clutter.</span></h2>
+      <p class="lead">Use slash commands or the classic <code>&gt;</code> prefix. Everything is documented through <code>&gt;help</code>.</p>
+    </div>
+
+    <div class="cmd-grid">
+      <div class="cmd-cat">
+        <h4>🛡 Moderation</h4>
+        <ul>
+          <li><code>&gt;ban</code> <span>Ban a member</span></li>
+          <li><code>&gt;kick</code> <span>Kick a member</span></li>
+          <li><code>&gt;mute</code> <span>Timeout a user</span></li>
+          <li><code>&gt;unmute</code> <span>Remove timeout</span></li>
+          <li><code>&gt;warn</code> <span>Warn a member</span></li>
+          <li><code>&gt;warnings</code> <span>List warnings</span></li>
+          <li><code>&gt;clearwarn</code> <span>Clear warnings</span></li>
+          <li><code>&gt;lock</code> <span>Lock a channel</span></li>
+          <li><code>&gt;unlock</code> <span>Unlock a channel</span></li>
+          <li><code>&gt;hide</code> / <code>&gt;unhide</code> <span>Hide channel</span></li>
+          <li><code>&gt;jail</code> / <code>&gt;unjail</code> <span>Jail user</span></li>
+          <li><code>&gt;purge</code> <span>Bulk delete</span></li>
+          <li><code>&gt;nuke</code> <span>Clone &amp; wipe channel</span></li>
+          <li><code>&gt;slowmode</code> <span>Set channel slowmode</span></li>
+          <li><code>&gt;role</code> <span>Add/remove roles</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>⚖️ Punishment</h4>
+        <ul>
+          <li><code>&gt;blreact add</code> <span>Blacklist a reaction</span></li>
+          <li><code>&gt;blreact remove</code> <span>Unblacklist</span></li>
+          <li><code>&gt;blreact list</code> <span>List blacklisted</span></li>
+          <li><code>&gt;blreact config</code> <span>Set warn/timeouts</span></li>
+          <li><code>&gt;blreact strikes</code> <span>View user strikes</span></li>
+          <li><code>&gt;blreact reset</code> <span>Reset user strikes</span></li>
+          <li><code>&gt;blacklist</code> <span>Blacklist a user</span></li>
+          <li><code>&gt;blword add</code> <span>Word blacklist</span></li>
+          <li><code>&gt;filters</code> <span>Word filter</span></li>
+          <li><code>&gt;block</code> <span>Channel block list</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🛡️ Antinuke</h4>
+        <ul>
+          <li><code>&gt;antinuke enable</code> <span>Master switch</span></li>
+          <li><code>&gt;antiban</code> <span>Stop mass-ban</span></li>
+          <li><code>&gt;antikick</code> <span>Stop mass-kick</span></li>
+          <li><code>&gt;antichcr</code> <span>Channel create</span></li>
+          <li><code>&gt;antichdl</code> <span>Channel delete</span></li>
+          <li><code>&gt;antichup</code> <span>Channel update</span></li>
+          <li><code>&gt;antirlcr</code> <span>Role create</span></li>
+          <li><code>&gt;antirldl</code> <span>Role delete</span></li>
+          <li><code>&gt;antirlup</code> <span>Role update</span></li>
+          <li><code>&gt;antieveryone</code> <span>Block @everyone</span></li>
+          <li><code>&gt;antiwebhook</code> <span>Webhook abuse</span></li>
+          <li><code>&gt;antibotadd</code> <span>Block bot adds</span></li>
+          <li><code>&gt;antiguild</code> <span>Server settings</span></li>
+          <li><code>&gt;antiprune</code> <span>Stop prune</span></li>
+          <li><code>&gt;wl</code> / <code>&gt;unwl</code> <span>Whitelist</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🤖 Automod</h4>
+        <ul>
+          <li><code>&gt;antispam</code> <span>Toggle anti-spam</span></li>
+          <li><code>&gt;antilink</code> <span>Block links</span></li>
+          <li><code>&gt;antiinvite</code> <span>Block invites</span></li>
+          <li><code>&gt;anticaps</code> <span>Block caps</span></li>
+          <li><code>&gt;antimention</code> <span>Block mass-mentions</span></li>
+          <li><code>&gt;antiemoji</code> <span>Emoji spam</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🎫 Tickets</h4>
+        <ul>
+          <li><code>/ticket setup</code> <span>Interactive setup</span></li>
+          <li><code>/ticket close</code> <span>Close current</span></li>
+          <li><code>/ticket lock</code> <span>Lock ticket</span></li>
+          <li><code>/ticket unlock</code> <span>Unlock ticket</span></li>
+          <li><code>/ticket claim</code> <span>Claim ticket</span></li>
+          <li><code>/ticket transcript</code> <span>Save transcript</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🎉 Engagement</h4>
+        <ul>
+          <li><code>&gt;giveaway</code> <span>Start giveaway</span></li>
+          <li><code>&gt;greroll</code> <span>Reroll winners</span></li>
+          <li><code>&gt;rank</code> <span>Show rank card</span></li>
+          <li><code>&gt;leaderboard</code> <span>XP leaderboard</span></li>
+          <li><code>&gt;invites</code> <span>Invite stats</span></li>
+          <li><code>&gt;welcome</code> <span>Welcome system</span></li>
+          <li><code>&gt;goodbye</code> <span>Goodbye system</span></li>
+          <li><code>&gt;boost</code> <span>Boost messages</span></li>
+          <li><code>&gt;birthday</code> <span>Birthday tracker</span></li>
+          <li><code>&gt;sticky</code> <span>Sticky messages</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🛠 Utility</h4>
+        <ul>
+          <li><code>&gt;steal</code> <span>Steal emoji/sticker</span></li>
+          <li><code>&gt;backup</code> <span>Server backup</span></li>
+          <li><code>&gt;qr</code> <span>QR generator</span></li>
+          <li><code>&gt;translate</code> <span>Translate text</span></li>
+          <li><code>&gt;minecraft</code> <span>MC server status</span></li>
+          <li><code>&gt;serverlist</code> <span>Owner: list servers</span></li>
+          <li><code>&gt;afk</code> <span>Set AFK status</span></li>
+          <li><code>&gt;calc</code> <span>Calculator</span></li>
+          <li><code>&gt;encryption</code> <span>Encrypt text</span></li>
+          <li><code>&gt;customrole</code> <span>Custom self-roles</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🎮 Games</h4>
+        <ul>
+          <li><code>&gt;blackjack</code> <span>Play 21</span></li>
+          <li><code>&gt;slots</code> <span>Slot machine</span></li>
+          <li><code>&gt;chess</code> <span>Chess match</span></li>
+          <li><code>&gt;rps</code> <span>Rock paper scissors</span></li>
+          <li><code>&gt;tictactoe</code> <span>Tic-tac-toe</span></li>
+          <li><code>&gt;connect4</code> <span>Connect Four</span></li>
+          <li><code>&gt;wordle</code> <span>Wordle</span></li>
+          <li><code>&gt;2048</code> <span>2048 game</span></li>
+          <li><code>&gt;battleship</code> <span>Battleship</span></li>
+          <li><code>&gt;reaction</code> <span>Reaction speed test</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>🔊 Voice &amp; J2C</h4>
+        <ul>
+          <li><code>&gt;j2c setup</code> <span>Join-to-Create</span></li>
+          <li><code>&gt;voice lock</code> <span>Lock your VC</span></li>
+          <li><code>&gt;voice unlock</code> <span>Unlock VC</span></li>
+          <li><code>&gt;voice limit</code> <span>User limit</span></li>
+          <li><code>&gt;voice rename</code> <span>Rename VC</span></li>
+          <li><code>&gt;voice claim</code> <span>Claim VC</span></li>
+        </ul>
+      </div>
+
+      <div class="cmd-cat">
+        <h4>📝 Server Setup</h4>
+        <ul>
+          <li><code>&gt;autorole</code> <span>Role on join</span></li>
+          <li><code>&gt;reactionroles</code> <span>Reaction roles</span></li>
+          <li><code>&gt;autoreact</code> <span>Auto-react messages</span></li>
+          <li><code>&gt;autoresponder</code> <span>Auto replies</span></li>
+          <li><code>&gt;logging</code> <span>Log channel setup</span></li>
+          <li><code>&gt;verification</code> <span>Verify gate</span></li>
+          <li><code>&gt;counting</code> <span>Counting channel</span></li>
+          <li><code>&gt;joindm</code> <span>DM new members</span></li>
+          <li><code>&gt;vanityroles</code> <span>Vanity status roles</span></li>
+          <li><code>&gt;prefix</code> <span>Change prefix</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stats" class="section section-alt">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">Performance</div>
+      <h2>Built for scale. <span class="muted">Tuned for speed.</span></h2>
+    </div>
+    <div class="grid grid-4">
+      <div class="metric"><div class="metric-num">99.9%</div><div class="metric-lbl">Uptime SLA</div></div>
+      <div class="metric"><div class="metric-num">&lt;50ms</div><div class="metric-lbl">Avg Response</div></div>
+      <div class="metric"><div class="metric-num">∞</div><div class="metric-lbl">Free Forever</div></div>
+      <div class="metric"><div class="metric-num">100%</div><div class="metric-lbl">Open Setup</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="invite" class="section cta-section">
+  <div class="container cta-inner">
+    <h2>Ready to dominate your Discord?</h2>
+    <p>Add ITACHI today and unlock the full crimson arsenal.</p>
+    <div class="hero-cta center">
+      <a class="btn btn-primary btn-lg" href="#" id="inviteBtn">Invite ITACHI</a>
+      <a class="btn btn-outline btn-lg" href="https://discord.gg/cvJzmU8qCn" target="_blank" rel="noopener">Join Support Server</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>Frequently asked.</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>Is ITACHI free?</summary>
+        <p>Yes — every command is free, forever. Premium-only perks are reserved for boosters of our support server.</p>
+      </details>
+      <details>
+        <summary>What's the default prefix?</summary>
+        <p>The default prefix is <code>&gt;</code>. Server admins can change it with <code>&gt;prefix &lt;new&gt;</code>.</p>
+      </details>
+      <details>
+        <summary>How does Blacklist React punishment work?</summary>
+        <p>Admins can blacklist any reaction emoji. The first time a member uses it they receive a warning, the second time they get a 10-minute timeout, and the third time a 1-hour timeout. All thresholds and durations can be changed with <code>&gt;blreact config</code>.</p>
+      </details>
+      <details>
+        <summary>Does antinuke really stop raids?</summary>
+        <p>Yes. ITACHI watches audit logs in real-time and instantly revokes dangerous permissions, restoring everything via the persistent <b>ITACHI</b> recovery role.</p>
+      </details>
+      <details>
+        <summary>How do I get help?</summary>
+        <p>Join our <a href="https://discord.gg/cvJzmU8qCn" target="_blank" rel="noopener">support server</a> — staff respond within minutes.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">ﾂ</span>
+      <span class="brand-name">ITACHI</span>
+      <p class="muted small">The ultimate all-in-one Discord bot.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h5>Product</h5>
+        <a href="#features">Features</a>
+        <a href="#commands">Commands</a>
+        <a href="#bot">The Bot</a>
+      </div>
+      <div>
+        <h5>Community</h5>
+        <a href="https://discord.gg/cvJzmU8qCn" target="_blank" rel="noopener">Support Server</a>
+        <a href="#invite">Invite Bot</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h5>Legal</h5>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom container">
+    <span>© <span id="yr"></span> ITACHI Bot — All copyright reserved by <b>MADARAX</b>.</span>
+    <span class="muted">MADARAX Development™</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
